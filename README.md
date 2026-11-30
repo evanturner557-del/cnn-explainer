@@ -1,3 +1,7 @@
+<p align="center"><img src="white-dragon.svg" width="96" alt="White Dragon"></p>
+
+> **White Dragon edition** of [poloclub/cnn-explainer](https://github.com/poloclub/cnn-explainer). Original LICENSE and credits retained.
+
 # CNN Explainer
 
 An interactive visualization system designed to help non-experts learn about Convolutional Neural Networks (CNNs)
